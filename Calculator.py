@@ -49,3 +49,18 @@ def greet(name):
     return "Hello, " + name + " . Welcome to my lemonade stand!"
 result = greet(name)
 print(result)
+
+# function, sum(add) . a,b then a+b
+
+input_a = float(input("Enter the first number to add: "))
+#input_a create the input for the "a" value
+input_b = float(input("Enter the second number to add: "))
+#input_b create the input for the "b" value
+def add(a, b):
+    return a + b
+#it create the function that add 2 numbers and return the result
+result = add(input_a, input_b)
+# it call the function add with the input values
+print("The sum is:", result)
+#it print the result of the addittion
+
