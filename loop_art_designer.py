@@ -7,8 +7,6 @@ for i in range(rows):
         print("* ", end="")
     print()
 
-print("\n===== FLOYD'S TRIANGLE =====")
-
 rows = int(input("Enter number of rows for Floyd's Triangle: "))
 number = 1
 
